@@ -641,7 +641,7 @@ Item {
         return panel.width > 0 ? Math.min(naturalWidth, Math.max(0, panel.width - Style.gapsOut * 2)) : naturalWidth
       }
       height: Math.max(Style.space(28), justificationLines.implicitHeight + Style.space(root.labelProgram !== "" ? 16 : 10))
-      anchors.horizontalCenter: card.horizontalCenter
+      anchors.horizontalCenter: parent.horizontalCenter
       anchors.bottom: card.top
       anchors.bottomMargin: Style.space(10)
       radius: root.cornerRadius
@@ -706,7 +706,7 @@ Item {
       opacity: shown
       width: Math.ceil(cancelText.implicitWidth) + Style.space(24)
       height: Math.max(Style.space(28), Math.ceil(cancelText.implicitHeight) + Style.space(10))
-      anchors.horizontalCenter: card.horizontalCenter
+      anchors.horizontalCenter: parent.horizontalCenter
       anchors.top: card.bottom
       anchors.topMargin: Style.space(10)
       radius: root.cornerRadius
